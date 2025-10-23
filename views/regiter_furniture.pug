@@ -1,0 +1,23 @@
+extends layout 
+block content
+  head
+    meta(charset='UTF-8')
+    title Register Furniture Stock
+    link(rel='stylesheet' href='/css/furniture.css')
+  header
+    h1 Register Furniture Stock
+    img.header-image(src="/images/furniture.jpg", alt="Furniture Header Image")
+  section
+    form
+      label Product Name:
+      input(type='text' placeholder='e.g. Sofa Set' required='')
+      label Material Type:
+      input(type='text' placeholder='e.g. Hard wood' required='')
+      label Quantity:
+      input(type='number' min='1' required='')
+      label Cost Price:
+      input(type='number' step='0.01' required='')
+      label Supplier:
+      input(type='text' required='')
+      button(type='submit') Save Furniture
+  script(src='js/mayondo.js')

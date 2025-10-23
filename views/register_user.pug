@@ -1,0 +1,24 @@
+extends layout 
+block content
+  head
+    meta(charset='UTF-8')
+    title Register User
+    link(rel='stylesheet' href='/css/user.css')
+  header
+    h1 Register a New User
+    img.header-image(src="/images/user.jpg", alt="User Registration Image")
+  section
+    form
+      label Full Name:
+      input(type='text' required='')
+      label Email:
+      input(type='email' required='')
+      label Role:
+      select(required='')
+        option Sales Agent
+        option Manager
+        option Warehouse Attendant
+      label Password:
+      input(type='password' required='')
+      button(type='submit') Register User
+  script(src='js/mayondo.js')

@@ -1,0 +1,23 @@
+extends layout 
+block content
+  head
+    meta(charset='UTF-8')
+    title Register Wood Stock
+    link(rel='stylesheet' href='/css/wood.css')
+  header
+    h1 Register Wood Stock
+    img.header-image(src="/images/wood.jpg", alt="Wood Header Image")
+  section
+    form
+      label Wood Type:
+      input(type='text' placeholder='e.g. Mahogany' required='')
+      label Quantity (in logs):
+      input(type='number' min='1' required='')
+      label Supplier Name:
+      input(type='text' required='')
+      label Cost Price per Unit:
+      input(type='number' step='0.01' required='')
+      label Date Received:
+      input(type='date' required='')
+      button(type='submit') Save Wood Stock
+  script(src='/js/mayondo.js')
